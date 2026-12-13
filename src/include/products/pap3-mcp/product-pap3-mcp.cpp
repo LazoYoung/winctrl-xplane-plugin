@@ -12,6 +12,7 @@
 #include "profiles/ff767-pap3-mcp-profile.h"
 #include "profiles/ff777-pap3-mcp-profile.h"
 #include "profiles/fps748-pap3-mcp-profile.h"
+#include "profiles/ixeg733-pap3-mcp-profile.h"
 #include "profiles/laminar-737-pap3-mcp-profile.h"
 #include "profiles/q4xp-pap3-mcp-profile.h"
 #include "profiles/dwsim-atr72-pap3-mcp-profile.h"
@@ -97,6 +98,9 @@ void ProductPAP3MCP::setProfileForCurrentAircraft() {
         profileReady = true;
     } else if (Laminar737PAP3MCPProfile::IsEligible()) {
         profile = new Laminar737PAP3MCPProfile(this);
+        profileReady = true;
+    } else if (IXEG733PAP3MCPProfile::IsEligible()) {
+        profile = new IXEG733PAP3MCPProfile(this);
         profileReady = true;
     } else if (B58PAP3MCPProfile::IsEligible()) {
         profile = new B58PAP3MCPProfile(this);

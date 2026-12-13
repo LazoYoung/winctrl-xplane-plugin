@@ -329,9 +329,11 @@
 		AEB000000000000000000021 /* aerobask-phenom-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AEB00000000000000000002C /* aerobask-phenom-pap3-mcp-profile.cpp */; };
 		7154CE000000000000000008 /* tu-154-ce-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7154CE000000000000000006 /* tu-154-ce-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000003 /* q4xp-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000002 /* q4xp-pap3-mcp-profile.cpp */; };
+		1EC733000000000000000003 /* ixeg733-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1EC733000000000000000002 /* ixeg733-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000033 /* rotatemd80-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000032 /* rotatemd80-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000023 /* dwsim-atr72-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000022 /* dwsim-atr72-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000004 /* q4xp-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000002 /* q4xp-pap3-mcp-profile.cpp */; };
+		1EC733000000000000000004 /* ixeg733-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1EC733000000000000000002 /* ixeg733-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000034 /* rotatemd80-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000032 /* rotatemd80-pap3-mcp-profile.cpp */; };
 		A4C4A9300000000000000024 /* dwsim-atr72-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A4C4A9300000000000000022 /* dwsim-atr72-pap3-mcp-profile.cpp */; };
 		AEB000000000000000000022 /* aerobask-phenom-pap3-mcp-profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AEB00000000000000000002C /* aerobask-phenom-pap3-mcp-profile.cpp */; };
@@ -695,7 +697,9 @@
 		AEB00000000000000000002C /* aerobask-phenom-pap3-mcp-profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "aerobask-phenom-pap3-mcp-profile.cpp"; sourceTree = "<group>"; };
 		7154CE000000000000000006 /* tu-154-ce-pap3-mcp-profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "tu-154-ce-pap3-mcp-profile.cpp"; sourceTree = "<group>"; };
 		A4C4A9300000000000000001 /* q4xp-pap3-mcp-profile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "q4xp-pap3-mcp-profile.h"; sourceTree = "<group>"; };
+		1EC733000000000000000001 /* ixeg733-pap3-mcp-profile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ixeg733-pap3-mcp-profile.h"; sourceTree = "<group>"; };
 		A4C4A9300000000000000002 /* q4xp-pap3-mcp-profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "q4xp-pap3-mcp-profile.cpp"; sourceTree = "<group>"; };
+		1EC733000000000000000002 /* ixeg733-pap3-mcp-profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "ixeg733-pap3-mcp-profile.cpp"; sourceTree = "<group>"; };
 		A4C4A9300000000000000031 /* rotatemd80-pap3-mcp-profile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "rotatemd80-pap3-mcp-profile.h"; sourceTree = "<group>"; };
 		A4C4A9300000000000000032 /* rotatemd80-pap3-mcp-profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rotatemd80-pap3-mcp-profile.cpp"; sourceTree = "<group>"; };
 		A4C4A9300000000000000021 /* dwsim-atr72-pap3-mcp-profile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "dwsim-atr72-pap3-mcp-profile.h"; sourceTree = "<group>"; };
@@ -1204,7 +1208,9 @@
 				AEB00000000000000000002C /* aerobask-phenom-pap3-mcp-profile.cpp */,
 				7154CE000000000000000006 /* tu-154-ce-pap3-mcp-profile.cpp */,
 				A4C4A9300000000000000001 /* q4xp-pap3-mcp-profile.h */,
+				1EC733000000000000000001 /* ixeg733-pap3-mcp-profile.h */,
 				A4C4A9300000000000000002 /* q4xp-pap3-mcp-profile.cpp */,
+				1EC733000000000000000002 /* ixeg733-pap3-mcp-profile.cpp */,
 				A4C4A9300000000000000031 /* rotatemd80-pap3-mcp-profile.h */,
 				A4C4A9300000000000000032 /* rotatemd80-pap3-mcp-profile.cpp */,
 				A4C4A9300000000000000021 /* dwsim-atr72-pap3-mcp-profile.h */,
@@ -1488,6 +1494,7 @@
 				AEB000000000000000000021 /* aerobask-phenom-pap3-mcp-profile.cpp in Sources */,
 				7154CE000000000000000008 /* tu-154-ce-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000003 /* q4xp-pap3-mcp-profile.cpp in Sources */,
+				1EC733000000000000000003 /* ixeg733-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000033 /* rotatemd80-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000023 /* dwsim-atr72-pap3-mcp-profile.cpp in Sources */,
 				F6C6E0352E8D5DAA00558F46 /* zibo-pap3-mcp-profile.cpp in Sources */,
@@ -1759,6 +1766,7 @@
 				AEB000000000000000000022 /* aerobask-phenom-pap3-mcp-profile.cpp in Sources */,
 				7154CE000000000000000007 /* tu-154-ce-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000004 /* q4xp-pap3-mcp-profile.cpp in Sources */,
+				1EC733000000000000000004 /* ixeg733-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000034 /* rotatemd80-pap3-mcp-profile.cpp in Sources */,
 				A4C4A9300000000000000024 /* dwsim-atr72-pap3-mcp-profile.cpp in Sources */,
 				F6C2086B2FC9702A006973EE /* rotatemd11-fcu-efis-profile.cpp in Sources */,
