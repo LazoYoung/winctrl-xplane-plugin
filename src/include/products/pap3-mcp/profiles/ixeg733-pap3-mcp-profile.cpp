@@ -66,7 +66,7 @@ IXEG733PAP3MCPProfile::IXEG733PAP3MCPProfile(ProductPAP3MCP *product) :
     },
         this);
 
-    Dataref::getInstance()->monitorExistingDataref<float>(kPower, [this, product](float) {
+    Dataref::getInstance()->monitorExistingDataref<bool>(kPower, [this, product](bool) {
         updateBrightness();
         product->forceStateSync();
     },
@@ -222,8 +222,11 @@ void IXEG733PAP3MCPProfile::buttonPressed(const PAP3MCPButtonDef *button, XPLMCo
 
     for (ClickCounter &counter : clickCounters) {
         if (button->dataref == counter.dataref) {
+            // Scheduling again while clicks are queued would keep postponing them
+            if (counter.pending == 0) {
+                XPLMSetFlightLoopCallbackInterval(writeNextClick, -1.0f, 1, &counter);
+            }
             counter.pending += static_cast<int>(button->value);
-            XPLMSetFlightLoopCallbackInterval(writeNextClick, -1.0f, 1, &counter);
             return;
         }
     }
@@ -274,13 +277,13 @@ void IXEG733PAP3MCPProfile::handleSwitchChanged(uint8_t byteOffset, uint8_t bitM
         return;
     }
 
-    // AP DISENGAGE bar: 0x04/0x80 = bar down, 0x05/0x01 = bar up
+    // AP DISENGAGE bar: 0x04/0x80 = bar up, 0x05/0x01 = bar down
     if (byteOffset == 0x04 && bitMask == 0x80) {
-        setControl(kDisengageBar, 1.0f);
+        setControl(kDisengageBar, 0.0f);
         return;
     }
     if (byteOffset == 0x05 && bitMask == 0x01) {
-        setControl(kDisengageBar, 0.0f);
+        setControl(kDisengageBar, 1.0f);
         return;
     }
 
